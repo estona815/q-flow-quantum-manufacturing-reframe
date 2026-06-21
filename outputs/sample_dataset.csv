@@ -1,0 +1,9 @@
+instance_name,job_id,product_family,release_slot,due_slot,inspection_required,rework_risk,predecessors,qualified_machines,processing_times
+medium,J0,B,0,5,False,0.17,[],"[""M0"", ""M2""]","{""M0"": 1, ""M2"": 1}"
+medium,J1,C,1,6,False,0.17,"[""J0""]","[""M0"", ""M2""]","{""M0"": 3, ""M2"": 4}"
+medium,J2,B,0,4,False,0.18,"[""J0""]","[""M0"", ""M1"", ""M2""]","{""M0"": 1, ""M1"": 1, ""M2"": 1}"
+medium,J3,C,0,4,False,0.06,"[""J1""]","[""M1"", ""M2""]","{""M1"": 2, ""M2"": 1}"
+medium,J4,A,0,6,False,0.15,"[""J2"", ""J3""]","[""M0"", ""M1""]","{""M0"": 2, ""M1"": 2}"
+medium,J5,B,1,6,False,0.1,"[""J2""]","[""M0"", ""M1""]","{""M0"": 2, ""M1"": 3}"
+medium,J6,C,0,4,False,0.09,[],"[""M1"", ""M2""]","{""M1"": 1, ""M2"": 1}"
+medium,J7,C,1,6,True,0.23,[],"[""M0"", ""M1"", ""M2""]","{""M0"": 3, ""M1"": 3, ""M2"": 4}"

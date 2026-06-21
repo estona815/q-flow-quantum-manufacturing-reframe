@@ -1,0 +1,4 @@
+problem_scale,num_jobs,num_machines,time_slots,method,objective_score,constraint_violation_count,makespan,waiting_time,machine_idle_time,inspection_lateness,setup_cost,runtime_seconds,qubo_variables,qubo_terms
+small,4,2,4,qubo_annealing,27.5,0,4,0,1,0,2.0,0.026933,23,175
+medium,8,3,6,qubo_annealing,100.5,1,6,5,0,0,2.0,0.044075,83,1661
+large,12,4,8,qubo_annealing,87.0,0,8,6,4,4,4.0,0.19886,184,5475
