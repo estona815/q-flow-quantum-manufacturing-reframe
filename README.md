@@ -2,6 +2,19 @@
 
 품질 이벤트 대응형 self-healing manufacturing을 목표로 하는 해커톤용 프로토타입입니다. 제조 작업을 `job-machine-time` 배정 문제로 바꿔 QUBO로 표현하고, 그 위에 `QC Agent -> Reframing Agent -> Recovery Planner Agent -> Validation Agent -> Harness Agent` 루프를 얹어 자동 복구까지 검증합니다.
 
+## English Abstract
+
+Quantum Manufacturing Reframe is a local, reproducible manufacturing scheduling prototype built for hackathon-style evaluation. It reframes `job-machine-time` assignment into a QUBO-style optimization problem, compares classical baselines against a quantum-inspired solver, and adds a self-healing agent loop that reacts to quality events such as machine outages, inspection spikes, and combined rework waves.
+
+## Reviewer Quick Links
+
+- English reviewer guide: [docs/reviewer_quickstart_en.md](docs/reviewer_quickstart_en.md)
+- Korean AI use case write-up: [docs/national_ai_case_submission_ko.md](docs/national_ai_case_submission_ko.md)
+- Short demo video script: [docs/demo_video_script_en.md](docs/demo_video_script_en.md)
+- Architecture overview: [docs/agent_architecture.md](docs/agent_architecture.md)
+- Benchmark report: [outputs/comparison_report.md](outputs/comparison_report.md)
+- Recovery harness report: [outputs/agent_harness_report.md](outputs/agent_harness_report.md)
+
 ## 프로젝트 요약
 
 - 산업 문제: 제조라인 작업 배치, 설비 할당, 검사 지연, 재검사 리스크, 설비 전환 비용, 설비 이벤트 이후 복구 의사결정이 동시에 얽힌 문제
@@ -25,7 +38,7 @@
 Python 표준 라이브러리만으로 실행되도록 작성했습니다.
 
 ```bash
-cd /Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe
+cd quantum-manufacturing-reframe
 python3 src/main.py
 ```
 
@@ -48,7 +61,7 @@ python3 src/main.py
 
 ## Agent Architecture
 
-에이전트 구조와 OpenAI Agents SDK 확장 경로는 [docs/agent_architecture.md](/Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe/docs/agent_architecture.md)에 정리했습니다. 현재 구현은 외부 API 없이도 재현 가능하도록 rule-based orchestration을 사용하고, 이후 [OpenAI Agents SDK](https://developers.openai.com/api/docs/guides/agents)와 [Sandbox Agents](https://developers.openai.com/api/docs/guides/agents/sandboxes) 구조로 확장할 수 있게 설계했습니다.
+에이전트 구조와 OpenAI Agents SDK 확장 경로는 [docs/agent_architecture.md](docs/agent_architecture.md)에 정리했습니다. 현재 구현은 외부 API 없이도 재현 가능하도록 rule-based orchestration을 사용하고, 이후 [OpenAI Agents SDK](https://developers.openai.com/api/docs/guides/agents)와 [Sandbox Agents](https://developers.openai.com/api/docs/guides/agents/sandboxes) 구조로 확장할 수 있게 설계했습니다.
 
 ## 고전 방식 vs 양자/양자영감 방식 비교
 
@@ -66,11 +79,15 @@ python3 src/main.py
 
 ## 제출 관련 문서
 
-- 최종 제안서 초안: [proposal/05_final_proposal_draft.md](/Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe/proposal/05_final_proposal_draft.md)
-- 발표 아웃라인: [docs/final_presentation_outline.md](/Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe/docs/final_presentation_outline.md)
-- 심사 전략: [docs/judging_strategy.md](/Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe/docs/judging_strategy.md)
-- 제출 체크리스트: [docs/submission_checklist.md](/Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe/docs/submission_checklist.md)
+- 최종 제안서 초안: [proposal/05_final_proposal_draft.md](proposal/05_final_proposal_draft.md)
+- 발표 아웃라인: [docs/final_presentation_outline.md](docs/final_presentation_outline.md)
+- 심사 전략: [docs/judging_strategy.md](docs/judging_strategy.md)
+- 제출 체크리스트: [docs/submission_checklist.md](docs/submission_checklist.md)
 
 ## AI 도구 활용
 
-AI 도구 사용 범위와 책임 분리는 [docs/ai_usage_disclosure.md](/Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe/docs/ai_usage_disclosure.md)에 정리했습니다.
+AI 도구 사용 범위와 책임 분리는 [docs/ai_usage_disclosure.md](docs/ai_usage_disclosure.md)에 정리했습니다.
+
+## License
+
+This repository is released under the [MIT License](LICENSE).

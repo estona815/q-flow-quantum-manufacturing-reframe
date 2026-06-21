@@ -12,23 +12,23 @@
 
 | problem_scale | method | objective_score | makespan | waiting_time | constraint_violation_count | runtime_seconds |
 | --- | --- | --- | --- | --- | --- | --- |
-| small | greedy | 27.5 | 4 | 0 | 0 | 0.000109 |
-| small | random_search | 26.0 | 4 | 0 | 0 | 0.009348 |
-| small | classical_sa | 26.0 | 4 | 0 | 0 | 0.081998 |
-| medium | greedy | 142.0 | 6 | 2 | 2 | 5.7e-05 |
-| medium | random_search | 92.0 | 6 | 2 | 1 | 0.02248 |
-| medium | classical_sa | 92.0 | 6 | 2 | 1 | 0.101957 |
-| large | greedy | 137.0 | 8 | 6 | 1 | 9.6e-05 |
-| large | random_search | 79.5 | 7 | 5 | 0 | 0.043988 |
-| large | classical_sa | 79.5 | 7 | 5 | 0 | 0.19709 |
+| small | greedy | 27.5 | 4 | 0 | 0 | 8e-05 |
+| small | random_search | 26.0 | 4 | 0 | 0 | 0.0093 |
+| small | classical_sa | 26.0 | 4 | 0 | 0 | 0.036849 |
+| medium | greedy | 142.0 | 6 | 2 | 2 | 6.7e-05 |
+| medium | random_search | 92.0 | 6 | 2 | 1 | 0.023934 |
+| medium | classical_sa | 92.0 | 6 | 2 | 1 | 0.099242 |
+| large | greedy | 137.0 | 8 | 6 | 1 | 0.000115 |
+| large | random_search | 79.5 | 7 | 5 | 0 | 0.043131 |
+| large | classical_sa | 79.5 | 7 | 5 | 0 | 0.211675 |
 
 ## 3. 양자영감 QUBO 결과
 
 | problem_scale | method | objective_score | makespan | waiting_time | constraint_violation_count | runtime_seconds |
 | --- | --- | --- | --- | --- | --- | --- |
-| small | qubo_annealing | 27.5 | 4 | 0 | 0 | 0.026933 |
-| medium | qubo_annealing | 100.5 | 6 | 5 | 1 | 0.044075 |
-| large | qubo_annealing | 87.0 | 8 | 6 | 0 | 0.19886 |
+| small | qubo_annealing | 27.5 | 4 | 0 | 0 | 0.021154 |
+| medium | qubo_annealing | 100.5 | 6 | 5 | 1 | 0.043271 |
+| large | qubo_annealing | 87.0 | 8 | 6 | 0 | 0.238752 |
 
 ## 4. QUBO 스케일링 관찰
 

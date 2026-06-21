@@ -162,4 +162,4 @@ AI 도구는 다음 범위에서 보조적으로 활용한다.
 
 ## 12. 참고문헌
 
-검증된 참고문헌 후보와 Sponsor Platform 관련 공식 자료는 [proposal/references.md](/Users/hantaeheuk/Documents/공모전용/quantum-manufacturing-reframe/proposal/references.md)에 정리한다.
+검증된 참고문헌 후보와 Sponsor Platform 관련 공식 자료는 [proposal/references.md](references.md)에 정리한다.
